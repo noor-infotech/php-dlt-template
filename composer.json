@@ -1,0 +1,48 @@
+{
+    "authors": [
+        {
+            "email": "info@noorinfotech.co.in",
+            "homepage": "https://noorinfotech.co.in",
+            "name": "Noor Infotech & Software Solutions"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "NoorInfotech\\DltTemplate\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoorInfotech\\DltTemplate\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "description": "A small, framework-free PHP library for Indian DLT SMS templates - render {#var#} placeholders, validate sender ID / PE ID / template ID formats, and count GSM-7 vs Unicode SMS segments offline, zero dependencies. No sending, no gateway.",
+    "homepage": "https://github.com/noor-infotech/php-dlt-template",
+    "keywords": [
+        "india",
+        "dlt",
+        "sms",
+        "template",
+        "trai",
+        "sender-id",
+        "gsm-7",
+        "unicode",
+        "segments"
+    ],
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "name": "noor-infotech/php-dlt-template",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "type": "library"
+}
